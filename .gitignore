@@ -1,0 +1,8 @@
+*.zip
+*.pt
+*.pth
+Apple_Only_Dataset*/
+Healthy-Defective-Fruits-main/
+freshness*/
+.DS_Store
+.ipynb_checkpoints/
