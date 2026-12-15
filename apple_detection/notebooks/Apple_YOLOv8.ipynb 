@@ -23,7 +23,7 @@
         "colab_type": "text"
       },
       "source": [
-        "<a href=\"https://colab.research.google.com/github/Rony-Levy/RotSpot-GenAI/blob/apple-detection/apple_detection/notebooks/Apple_YOLOv8.ipynb%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+        "<a href=\"https://colab.research.google.com/github/Rony-Levy/RotSpot-GenAI/blob/main/apple_detection/notebooks/Apple_YOLOv8.ipynb%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
       ]
     },
     {
@@ -6371,11 +6371,11 @@
         "    print(\"המודל לא נמצא בנתיב הזה\")"
       ],
       "metadata": {
-        "id": "q0eKkVuKjl_6",
-        "outputId": "28f3f574-84e8-49f2-cc2d-c12f506b42d5",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "q0eKkVuKjl_6",
+        "outputId": "28f3f574-84e8-49f2-cc2d-c12f506b42d5"
       },
       "execution_count": 1,
       "outputs": [
@@ -6395,11 +6395,11 @@
         "drive.mount('/content/drive')"
       ],
       "metadata": {
-        "id": "xMzI6-w5j1Bj",
-        "outputId": "0acd9426-3f9c-4601-aada-b8649fe0b3c2",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "xMzI6-w5j1Bj",
+        "outputId": "0acd9426-3f9c-4601-aada-b8649fe0b3c2"
       },
       "execution_count": 2,
       "outputs": [
@@ -6578,12 +6578,12 @@
         "files.download('/content/Midterm_Extras.zip')"
       ],
       "metadata": {
-        "id": "9Dph8D8216f0",
-        "outputId": "1ac1b70a-d9cf-464c-cc2e-2d0d2e1704e0",
         "colab": {
           "base_uri": "https://localhost:8080/",
           "height": 624
-        }
+        },
+        "id": "9Dph8D8216f0",
+        "outputId": "1ac1b70a-d9cf-464c-cc2e-2d0d2e1704e0"
       },
       "execution_count": 3,
       "outputs": [
@@ -6752,12 +6752,12 @@
         "files.download(OUT + '/closest_test_train_pairs.jpg')"
       ],
       "metadata": {
-        "id": "RIwhyNb2Hy4M",
-        "outputId": "53a458f9-83c8-422f-a268-6f25340e2fe5",
         "colab": {
           "base_uri": "https://localhost:8080/",
           "height": 156
-        }
+        },
+        "id": "RIwhyNb2Hy4M",
+        "outputId": "53a458f9-83c8-422f-a268-6f25340e2fe5"
       },
       "execution_count": 5,
       "outputs": [
@@ -6914,11 +6914,11 @@
         "print('DONE ->',f'https://github.com/{OWNER}/{REPO}/pull/new/{BRANCH}')"
       ],
       "metadata": {
-        "id": "uPC20Y8ywWQT",
-        "outputId": "43475a83-f527-4136-ff9d-0954e78d8803",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "uPC20Y8ywWQT",
+        "outputId": "43475a83-f527-4136-ff9d-0954e78d8803"
       },
       "execution_count": 4,
       "outputs": [
