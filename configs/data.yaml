@@ -2,6 +2,8 @@ path: /content/drive/MyDrive/Apple_Project/Apple_Only_Dataset_Split
 train: train/images
 val: valid/images
 test: test/images
+
+nc: 2
 names:
   0: Fresh Apple
   1: Rotten Apple
